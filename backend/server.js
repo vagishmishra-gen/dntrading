@@ -22,7 +22,7 @@ app.use(express.urlencoded({ extended: true }));
 // CORS - Allow requests from frontend domain
 app.use(
   cors({
-    origin: ["https://dntrading.co.in, http://www.dntrading.co.in, http://3.89.116.134",],
+    origin: ["https://dntrading.co.in", "http://www.dntrading.co.in", "http://3.89.116.134"],
     methods: ["GET", "POST", "PUT", "DELETE"],
     credentials: true
   })
